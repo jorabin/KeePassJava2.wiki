@@ -3,7 +3,7 @@ You can always check out the [change log](https://github.com/jorabin/KeePassJava
 
 ## Still In progress `2.2-SNAPSHOT`
 
-How time does fly. It's now May of 2023 and I am testing reading and writing of V4, which so far is going well, but it's only been a couple of days now.
+How time does fly. It's now May of 2023 and I am testing reading and writing of V4, which so far is going well, but it's only been a couple of days now. Committing to branch `master`.
 
 ## In Progress `2.2-SNAPSHOT` Version 4 KDBX File Format
 
