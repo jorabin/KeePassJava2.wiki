@@ -1,6 +1,10 @@
 # Status
 You can always check out the [change log](https://github.com/jorabin/KeePassJava2/blob/master/CHANGELOG.md), for details of updates/releases.
 
+## Still In progress `2.2-SNAPSHOT`
+
+How time does fly. It's now May of 2023 and I am testing reading and writing of V4, which so far is going well, but it's only been a couple of days now.
+
 ## In Progress `2.2-SNAPSHOT` Version 4 KDBX File Format
 
 During January of 2018 I have had some welcome down time and have spent some of it looking at Version 4 file format and adding code and refactoring to accommodate this.
