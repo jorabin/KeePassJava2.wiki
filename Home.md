@@ -1,19 +1,18 @@
 # Status
-You can always check out the [change log](https://github.com/jorabin/KeePassJava2/blob/master/CHANGELOG.md), for details of updates/releases.
 
-## Still In progress `2.2-SNAPSHOT`
+## 14 September 2024
 
-How time does fly. It's now May of 2023 and I am testing reading and writing of V4, which so far is going well, but it's only been a couple of days now. Committing to branch `master`.
+Time flies. In the last few days:
 
-## In Progress `2.2-SNAPSHOT` Version 4 KDBX File Format
+- I have released 2.2.2 which adds Jackson XML parsing to the list of XML parsing techniques, with a view to withdrawing the other KDBX parsers. It also fixes KeyFile processing which was incomplete. Thanks Giuseppe Valente.
 
-During January of 2018 I have had some welcome down time and have spent some of it looking at Version 4 file format and adding code and refactoring to accommodate this.
+- Working on 2.2.3 which is on `develop` and which is available via Sonatype snapshot repo. This provides some answers to storing passwords in plain text and as Strings. 
 
-So far I have got the kdbx decoding working and have updated the implementations for the revised XML structure and the new date format. If you're interested, that work is on branch `feat/v4`. 
+- Working on 2.3 which is on `v3` which breaks backwards compatibility but simplifies the interfaces (by removing generics). Also removes the old KDBX parsers and makes other breaking changes to the API, which are in the interests of simplification. Also available in the snapshot repo.
 
-There's still tidying up to do of the kdbx processing, plus of course, there's always a load of tests to do.
-
-## Contributions
+## Contributions and Issues
 
 I very much welcome contributions, please contribute by making a pull request to branch `develop`. Please make sure that you accompany any changes with unit tests.
+
+I'm not always brilliant at responding in a timely way. Sorry.
 
