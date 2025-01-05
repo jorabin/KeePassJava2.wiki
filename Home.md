@@ -1,5 +1,9 @@
 # Status
 
+## 05 January 2025
+
+- I have released 2.2.3 which has the memory protection features described below. Also fixes parsing problems relating to KeePass file format and handling of Custom Data.
+
 ## 14 September 2024
 
 Time flies. In the last few days:
