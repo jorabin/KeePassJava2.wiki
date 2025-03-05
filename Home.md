@@ -1,5 +1,9 @@
 # Status
 
+## 05 March 2025
+
+- Release 2.2.4 which fixes some problems in KeePassXC with parsing XML generated in the Jackson module.
+
 ## 05 January 2025
 
 - I have released 2.2.3 which has the memory protection features described below. Also fixes parsing problems relating to KeePass file format and handling of Custom Data.
