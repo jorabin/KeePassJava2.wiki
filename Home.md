@@ -1,5 +1,10 @@
 # Status
 
+## 17 March 2026
+
+- Release 2.2.5-SNAPSHOT
+- Release 3.0.0-SNAPSHOT
+
 ## 05 March 2025
 
 - Release 2.2.4 which fixes some problems in KeePassXC with parsing XML generated in the Jackson module.
