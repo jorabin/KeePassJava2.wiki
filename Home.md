@@ -1,5 +1,20 @@
 # Status
 
+## 3 October 2026
+
+As I am fond of saying, like London buses you wait for ages then 4 come at once.
+
+There has been a recent flurry of activity, with loads of repo tidy up and clearing down of issues, resulting in the following:
+
+- Release 3.0.0
+- Release 3.0.1-SNAPSHOT
+- Release 2.2.6
+- Release 2.2.7-SNAPSHOT
+
+Version 2 is now definitely restricted to bug fixes, please stop using SimpleDatabase, JAXB and DOM databases, all are deprecated. And won't even be fixed. Migration to 3.0.0 will require code changes, hopefully not too painful.
+
+Please see the [Release Notes](https://github.com/jorabin/KeePassJava2/releases/tag/KeePassJava2-3.0.0) and [CHANGELOG.md](https://github.com/jorabin/KeePassJava2/blob/62d3474b99b9cdcabd7cc6d4f0724e1498b685cd/CHANGELOG.md).
+
 ## 17 March 2026
 
 - Release 2.2.5-SNAPSHOT
